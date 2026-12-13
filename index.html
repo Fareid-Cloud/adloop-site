@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdLoop — every cost recalculated on verified conversations</title>
+<meta name="description" content="AdLoop checks every ad conversion against a real WhatsApp or Messenger conversation, then recalculates cost, ROAS and decisions on what actually happened. Google, Meta and TikTok. Arabic and English.">
+<link rel="canonical" href="https://fareid-cloud.github.io/adloop-site/">
+<link rel="alternate" hreflang="en" href="https://fareid-cloud.github.io/adloop-site/">
+<link rel="alternate" hreflang="ar" href="https://fareid-cloud.github.io/adloop-site/ar/">
+<link rel="alternate" hreflang="x-default" href="https://fareid-cloud.github.io/adloop-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AdLoop — two numbers, only one of them is real">
+<meta property="og:description" content="Verified conversions, not platform conversions. AdLoop recalculates every cost on conversations that actually happened.">
+<meta property="og:locale" content="en">
+<meta property="og:locale:alternate" content="ar">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="preload" href="assets/fonts/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230B0B0C'/><path d='M9 16a7 7 0 1 1 7 7' fill='none' stroke='%23FF3B1F' stroke-width='3'/><path d='M13 19l3 4 6-8' fill='none' stroke='%23FF3B1F' stroke-width='3'/></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AdLoop","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Marketing intelligence that recalculates ad performance on verified WhatsApp and Messenger conversations instead of platform-reported conversions.","url":"https://fareid-cloud.github.io/adloop-site/","inLanguage":["en","ar"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}
+</script>
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+
+<header class="header" id="header">
+  <a class="brand" href="./" aria-label="AdLoop home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 16a7 7 0 1 1 7 7" fill="none" stroke="#FF3B1F" stroke-width="3"/><path d="M13 19l3 4 6-8" fill="none" stroke="#FF3B1F" stroke-width="3"/></svg>
+    AdLoop
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#problem">The problem</a>
+    <a href="#truth">Truth Center</a>
+    <a href="#product">Product</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="hd-end">
+    <span class="lang"><a href="./" aria-current="true">EN</a>/<a href="ar/" lang="ar" hreflang="ar">ع</a></span>
+    <a class="btn" href="https://adloop-saas.vercel.app/signup">Start free</a>
+    <button class="menu-btn" id="menuOpen" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="sheet__close" id="menuClose">Close</button>
+  <a href="#problem">The problem</a>
+  <a href="#truth">Truth Center</a>
+  <a href="#product">Product</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#faq">FAQ</a>
+  <a href="ar/" lang="ar" hreflang="ar">العربية</a>
+</div>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__meta">
+        <span class="mono">AdLoop · marketing intelligence</span>
+        <span class="mono">Google Ads · Meta · TikTok</span>
+      </div>
+      <h1>Two numbers.<br>Only one of them is <em>real</em>.</h1>
+      <p class="hero__sub">Your platform counts a conversion when someone taps, clicks or sends a form. AdLoop counts it when a real conversation happens. Then every cost, every decision and every budget move is recalculated on that second number.</p>
+      <div class="hero__cta">
+        <a class="btn" href="https://adloop-saas.vercel.app/signup">Start free
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#pricing">See pricing</a>
+        <span class="note">No card. Free plan, no expiry.</span>
+      </div>
+
+      <div class="diagram" aria-label="How verification works">
+        <div class="diagram__head">
+          <p class="mono" style="color:var(--muted-2)">How a conversion is verified</p>
+          <div class="diagram__legend">
+            <span class="dot-key"><i></i> verified conversation</span>
+            <span class="dot-key off"><i></i> reported, never happened</span>
+          </div>
+        </div>
+        <div class="flow">
+          <div>
+            <p class="pool-label">What the platform reports</p>
+            <div class="pool">
+              <i></i><i class="off"></i><i></i><i></i><i class="off"></i><i></i><i class="off"></i><i></i>
+              <i></i><i class="off"></i><i></i><i></i><i class="off"></i><i></i><i></i><i class="off"></i>
+              <i></i><i></i><i class="off"></i><i></i>
+            </div>
+          </div>
+          <div class="flow__arrow">every click carries an ID<br>→<br>the WhatsApp code or the Messenger reply comes back</div>
+          <div>
+            <p class="pool-label">What you get charged for</p>
+            <div class="pool">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="problem">
+    <div class="wrap">
+      <div class="head">
+        <p class="label" data-reveal>01 — The problem</p>
+        <div>
+          <h2 data-reveal>A conversion is a claim until something confirms it.</h2>
+          <p data-reveal data-delay="1">Four things inflate the number you report to yourself every month. None of them are the platform lying on purpose. All of them cost you money.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card" data-reveal><p class="card__n">01</p><h3>Duplicate clicks</h3><p>The same person taps the ad twice on the way to the same message. Two conversions, one customer.</p></article>
+        <article class="card" data-reveal data-delay="1"><p class="card__n">02</p><h3>Forms never answered</h3><p>Someone submits and never replies. Counted as a lead, billed as a lead, chased for a week for nothing.</p></article>
+        <article class="card" data-reveal data-delay="2"><p class="card__n">03</p><h3>Numbers that go nowhere</h3><p>A wrong digit, a blocked number, a WhatsApp that never opens. The click was real. The customer was not.</p></article>
+        <article class="card" data-reveal data-delay="3"><p class="card__n">04</p><h3>Cross-device double count</h3><p>Click on a phone, buy on a laptop. Two platforms take credit for the same order in the same week.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink" id="truth">
+    <div class="wrap">
+      <div class="head">
+        <p class="label" data-reveal>02 — Truth Center</p>
+        <div>
+          <h2 data-reveal>The screen that decides what you actually pay for.</h2>
+          <p data-reveal data-delay="1">One page, every platform side by side: what it claimed, what arrived, and the difference in percent. Every cost in the product is recalculated on the verified column.</p>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Verified conversions</p><h3>Every click carries an ID.</h3></div>
+        <div>
+          <p>A small AdLoop tag on your site captures the click ID. The WhatsApp message arrives with that ID in the prefilled text; Messenger conversations are checked for a real reply, not just an opening. When it comes back, the conversion is confirmed once — and only once.</p>
+          <ul><li>Works with a WhatsApp link and a prefilled code, no WhatsApp API needed</li><li>Messenger conversations scored on whether the person actually answered</li><li>Duplicates collapsed on the click ID, not on the phone number</li></ul>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Inflation per platform</p><h3>What each platform claimed, next to what happened.</h3></div>
+        <div>
+          <p>Google, Meta and TikTok measured on the same definition of a conversion. The gap between the two columns is the number nobody shows you: how much of the reported result was never a customer.</p>
+          <ul><li>Side-by-side per platform, per campaign, per period you choose</li><li>Any date range, not three fixed buttons</li><li>The comparison written out in a sentence, not left for you to interpret</li></ul>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Cost per real result</p><h3>CPL, CPA and ROAS on verified only.</h3></div>
+        <div>
+          <p>The same spend divided by the smaller, real number. Sometimes the campaign is better than you thought. Often it is worse. Either way you stop budgeting on a figure that flatters itself.</p>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Lead quality</p><h3>Which campaign brings buyers, which brings browsers.</h3></div>
+        <div>
+          <p>Each verified conversation is labelled, so the campaign with the cheapest lead stops looking like the winner when it is only the cheapest at collecting curiosity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="product">
+    <div class="wrap">
+      <div class="head">
+        <p class="label" data-reveal>03 — The rest of the loop</p>
+        <div>
+          <h2 data-reveal>Verification is the start. The product is what you do with it.</h2>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Send the truth back</p><h3>Teach the algorithm who actually bought.</h3></div>
+        <div>
+          <p>Verified customers are uploaded back to Meta (Conversions API), TikTok (Events API) and Google (click conversions) on a daily job. The platforms stop optimising towards forms and start optimising towards the people who turned into customers.</p>
+          <ul><li>Meta CAPI</li><li>TikTok Events API</li><li>Google uploadClickConversions</li><li>Daily sync, with the state of every upload visible</li></ul>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Creative decisions</p><h3>Scale, kill or watch — per ad, not per campaign.</h3></div>
+        <div>
+          <p>Every creative gets a decision from its own numbers. Scale raises the parent budget, and it executes for real, behind a monthly change ceiling so one bad day cannot move your account 40%.</p>
+          <ul><li>Per-ad Scale / Kill / Watch with the reason attached</li><li>Executed through the platform, with a guard before any bid change</li><li>Experiments: before and after a single edit, so you know what caused it</li><li>Automation rules on spend, CPC or cost per result</li></ul>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Commerce</p><h3>Product-level ROAS, from the store that made the sale.</h3></div>
+        <div>
+          <p>Connect the store and AdLoop reads the actual orders, not the platform's version of them: which product sold, at what price, against which campaign. The pricing check flags SKUs that are being sold at a loss after ad cost.</p>
+          <ul><li>Shopify, Salla, Zid, WooCommerce, EasyOrders</li><li>Winning campaign, product and platform in one view</li><li>SKU matching, so a sale is counted once</li></ul>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Ask your data</p><h3>Your account, queryable in plain language.</h3></div>
+        <div>
+          <p>AdLoop exposes an MCP server with fourteen read tools and a key you control. Connect Claude or ChatGPT to the workspace and ask why a campaign is underperforming; the answer comes from your verified numbers, not from a screenshot you pasted.</p>
+          <ul><li>Read-only access, keyed per workspace</li><li>Works with any MCP client</li><li>Nothing is written back to the ad account from a question</li></ul>
+        </div>
+      </div>
+      <div class="feature" data-reveal>
+        <div><p class="kicker">Teams</p><h3>One workspace per client, seats that fit the job.</h3></div>
+        <div>
+          <p>Viewer seats are free, so the owner and the accountant each get their own login instead of sharing a password. Operator seats can execute and connect accounts. Data is isolated per workspace, with 2FA, CSRF protection and rate limiting on the account.</p>
+          <ul><li>Multiple workspaces per subscription</li><li>Viewer and operator roles with separate limits</li><li>Arabic and English interface, RTL by default in Arabic</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--bone" id="pricing">
+    <div class="wrap">
+      <div class="head">
+        <p class="label" data-reveal>04 — Pricing</p>
+        <div>
+          <h2 data-reveal>Published prices. No sales call to find out.</h2>
+          <p data-reveal data-delay="1">Egypt is priced for Egypt. The Gulf and the rest of the world pay the dollar list. Yearly billing charges ten months.</p>
+        </div>
+      </div>
+      <div class="cur" role="group" aria-label="Currency">
+        <button data-cur="EGP" aria-pressed="true">EGP</button>
+        <button data-cur="SAR" aria-pressed="false">SAR</button>
+        <button data-cur="USD" aria-pressed="false">USD</button>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <p class="plan__name">Free</p>
+          <p class="plan__price" data-price="0" data-suffix="EGP">0 <span data-suffix-text>EGP</span></p>
+          <p class="plan__desc">One workspace to see what the gap looks like on your own account.</p>
+          <ul><li>1 platform, 1 ad account</li><li>200 verified conversions a month</li><li>1 month of history</li><li>Scale / Kill / Watch, view only</li></ul>
+          <a class="btn btn--ghost" href="https://adloop-saas.vercel.app/signup">Start free</a>
+        </article>
+        <article class="plan">
+          <p class="plan__name">Starter</p>
+          <p class="plan__price" data-price="899" data-sar="189" data-usd="49">899 <span data-suffix-text>EGP</span></p>
+          <p class="plan__desc">For one brand spending real money and needing the real number.</p>
+          <ul><li>All platforms, 1 ad account each</li><li>2,000 verified conversions a month</li><li>12 months of history</li><li>Offline sync to one platform</li><li>3 automation rules, 2 stores</li></ul>
+          <a class="btn btn--ghost" href="https://adloop-saas.vercel.app/signup">Start</a>
+        </article>
+        <article class="plan plan--hi">
+          <p class="plan__name">Pro</p>
+          <p class="plan__price" data-price="2499" data-sar="559" data-usd="149">2,499 <span data-suffix-text>EGP</span></p>
+          <p class="plan__desc">The plan most accounts belong on. Three clients or three brands.</p>
+          <ul><li>3 workspaces, 3 ad accounts per platform</li><li>10,000 verified conversions a month</li><li>24 months of history</li><li>Offline sync to all three platforms</li><li>15 automation rules, 9 stores</li><li>3 viewer seats, scheduled reports</li></ul>
+          <a class="btn" href="https://adloop-saas.vercel.app/signup">Start</a>
+        </article>
+        <article class="plan">
+          <p class="plan__name">Agency</p>
+          <p class="plan__price" data-price="6999" data-sar="1499" data-usd="399">6,999 <span data-suffix-text>EGP</span></p>
+          <p class="plan__desc">A portfolio of clients, each with its own isolated workspace.</p>
+          <ul><li>15 workspaces, 15 ad accounts</li><li>50,000 verified conversions a month</li><li>Unlimited automation rules</li><li>10 viewer seats, 3 operator seats</li><li>30 stores</li></ul>
+          <a class="btn btn--ghost" href="https://adloop-saas.vercel.app/signup">Start</a>
+        </article>
+      </div>
+      <p class="pricing-note">Larger accounts and custom data setups are quoted individually. Prices are monthly; yearly billing charges ten months for twelve.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="head">
+        <p class="label" data-reveal>05 — Questions</p>
+        <h2 data-reveal>Straight answers.</h2>
+      </div>
+      <div class="faq">
+        <details data-reveal><summary>Do I have to change how my ads run?</summary><p>No. You connect the ad account with OAuth and AdLoop reads it alongside whatever you already do. Nothing is changed in the account unless you turn on execution for automation or Scale.</p></details>
+        <details data-reveal><summary>Do I need a WhatsApp Business API?</summary><p>No. Verification works with a WhatsApp link and a code inside the prefilled message, matched by the click ID. Messenger conversations are read through the page's own webhook.</p></details>
+        <details data-reveal><summary>Which platforms are supported?</summary><p>Google Ads, Meta and TikTok, for reading performance and for uploading verified conversions back. Stores: Shopify, Salla, Zid, WooCommerce and EasyOrders.</p></details>
+        <details data-reveal><summary>What happens to my data?</summary><p>Each workspace is isolated, seats are separate logins, and the account has two-factor authentication, CSRF protection and rate limiting. Questions asked through the MCP server are read-only.</p></details>
+        <details data-reveal><summary>Is it in Arabic?</summary><p>The interface runs in Arabic and English. Arabic is a real layout, right-to-left, not a translated menu.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2 data-reveal>Find out what your account <em>actually</em> produced.</h2>
+      <p data-reveal data-delay="1">Connect one account on the free plan. The gap shows up on the first screen, before you pay anything.</p>
+      <p style="margin-top:2rem" data-reveal data-delay="2">
+        <a class="btn" href="https://adloop-saas.vercel.app/signup">Start free
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <p>© <span id="year">2026</span> AdLoop</p>
+    <nav aria-label="Footer">
+      <a href="#truth">Truth Center</a>
+      <a href="#pricing">Pricing</a>
+      <a href="https://adloop-saas.vercel.app/login">Sign in</a>
+      <a href="ar/" lang="ar" hreflang="ar">العربية</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
