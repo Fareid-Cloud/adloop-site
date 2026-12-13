@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fareid-cloud.github.io/adloop-site/sitemap.xml
