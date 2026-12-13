@@ -47,6 +47,21 @@
     b.addEventListener('click', function () { setCurrency(b.dataset.cur); });
   });
 
+  // Theme: dark is the original mode
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('themeBtn');
+  try {
+    var saved = localStorage.getItem('adloop-theme');
+    if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  } catch (e) {}
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('adloop-theme', next); } catch (e) {}
+    });
+  }
+
   // Mobile menu
   var sheet = document.getElementById('sheet');
   var openBtn = document.getElementById('menuOpen');

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>AdLoop — social card</title>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  html,body{width:1200px;height:630px;overflow:hidden}
+  .og{width:1200px;height:630px;padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between;background:var(--bg);position:relative}
+  .og::after{content:"";position:absolute;inset-inline-end:-120px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(59,130,246,.16),transparent 70%)}
+  .og__top{display:flex;align-items:center;gap:16px;position:relative}
+  .og__top svg{width:52px;height:52px}
+  .og__name{font-size:34px;font-weight:600;letter-spacing:-.02em}
+  .og__mid{position:relative}
+  .og h1{font-size:76px;line-height:1.04;letter-spacing:-.035em;max-width:16ch;font-weight:600}
+  .og h1 em{font-style:normal;color:var(--blue)}
+  .og p{margin-top:20px;font-size:21px;color:var(--text-2);max-width:44ch}
+  .og__foot{display:flex;justify-content:space-between;align-items:center;font-size:17px;color:var(--text-3);position:relative}
+  .og__keys{display:flex;gap:22px}
+  .og__keys span{display:inline-flex;align-items:center;gap:8px}
+  .og__keys i{width:11px;height:11px;border-radius:2px;display:inline-block}
+</style>
+</head>
+<body>
+<div class="og">
+  <div class="og__top">
+    <svg viewBox="0 0 96 96" aria-hidden="true"><defs><clipPath id="amk"><rect width="96" height="96" rx="21"/></clipPath></defs><g clip-path="url(#amk)"><path d="M0 0h96v5.5L5.5 96H0z" fill="#3B82F6" fill-opacity=".32"/><path d="M96 19.7V96H19.7z" fill="#3B82F6"/></g></svg>
+    <span class="og__name">AdLoop</span>
+  </div>
+  <div class="og__mid">
+    <h1>Two numbers.<br>Only one of them is <em>real</em>.</h1>
+    <p>Every cost recalculated on verified WhatsApp and Messenger conversations.</p>
+  </div>
+  <div class="og__foot">
+    <span>Google Ads · Meta · TikTok · Shopify · Salla · Zid</span>
+    <span class="og__keys">
+      <span><i style="background:var(--verified)"></i>verified</span>
+      <span><i style="background:repeating-linear-gradient(45deg,var(--claimed) 0 2px,transparent 2px 4px);box-shadow:inset 0 0 0 1px var(--claimed)"></i>claimed</span>
+    </span>
+  </div>
+</div>
+</body>
+</html>
