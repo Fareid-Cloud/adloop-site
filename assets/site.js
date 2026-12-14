@@ -61,15 +61,22 @@
     return b ? b.dataset.cur : 'EGP';
   }
   function money(n, cur) {
-    return n.toLocaleString('en-US', { maximumFractionDigits: 0 }) + ' ' + cur;
+    var d = n > 0 && n < 10 ? 2 : 0;
+    return n.toLocaleString('en-US', { maximumFractionDigits: d }) + ' ' + cur;
   }
+  function clean(v) {
+    var n = Number(v);
+    if (!isFinite(n) || n < 0) return 0;
+    return n;
+  }
+  var cGapLabel = document.getElementById('calcGapLabel');
   function recalc() {
     if (!cSpend || !cClaimed || !cVerified) return;
     var cur = activeCurrency();
     if (cCurLabel) cCurLabel.textContent = cur;
-    var spend = Number(cSpend.value) || 0;
-    var claimed = Number(cClaimed.value) || 0;
-    var verified = Number(cVerified.value) || 0;
+    var spend = clean(cSpend.value);
+    var claimed = clean(cClaimed.value);
+    var verified = clean(cVerified.value);
     var perClaimed = claimed > 0 ? spend / claimed : null;
     var perVerified = verified > 0 ? spend / verified : null;
     cOutC.textContent = perClaimed === null ? '—' : money(perClaimed, cur);
@@ -77,6 +84,11 @@
     if (perClaimed && perVerified) {
       var pct = Math.round((perVerified / perClaimed - 1) * 100);
       cOutG.textContent = (pct < 0 ? '\u2212' + Math.abs(pct) : String(pct)) + '%';
+      if (cGapLabel) {
+        cGapLabel.textContent = pct > 0 ? cGapLabel.dataset.higher
+          : pct < 0 ? cGapLabel.dataset.lower
+          : cGapLabel.dataset.same;
+      }
     } else {
       cOutG.textContent = '—';
     }
