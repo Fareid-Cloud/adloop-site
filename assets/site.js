@@ -44,8 +44,47 @@
     });
   }
   buttons.forEach(function (b) {
-    b.addEventListener('click', function () { setCurrency(b.dataset.cur); });
+    b.addEventListener('click', function () { setCurrency(b.dataset.cur); if (typeof recalc === 'function') recalc(); });
   });
+
+
+  // The arithmetic: what the platform reports against what happened
+  var cSpend = document.getElementById('calcSpend');
+  var cClaimed = document.getElementById('calcClaimed');
+  var cVerified = document.getElementById('calcVerified');
+  var cOutC = document.getElementById('calcOutClaimed');
+  var cOutV = document.getElementById('calcOutVerified');
+  var cOutG = document.getElementById('calcOutGap');
+  var cCurLabel = document.querySelector('[data-calc-cur]');
+  function activeCurrency() {
+    var b = document.querySelector('.cur button[aria-pressed="true"]');
+    return b ? b.dataset.cur : 'EGP';
+  }
+  function money(n, cur) {
+    return n.toLocaleString('en-US', { maximumFractionDigits: 0 }) + ' ' + cur;
+  }
+  function recalc() {
+    if (!cSpend || !cClaimed || !cVerified) return;
+    var cur = activeCurrency();
+    if (cCurLabel) cCurLabel.textContent = cur;
+    var spend = Number(cSpend.value) || 0;
+    var claimed = Number(cClaimed.value) || 0;
+    var verified = Number(cVerified.value) || 0;
+    var perClaimed = claimed > 0 ? spend / claimed : null;
+    var perVerified = verified > 0 ? spend / verified : null;
+    cOutC.textContent = perClaimed === null ? '—' : money(perClaimed, cur);
+    cOutV.textContent = perVerified === null ? '—' : money(perVerified, cur);
+    if (perClaimed && perVerified) {
+      var pct = Math.round((perVerified / perClaimed - 1) * 100);
+      cOutG.textContent = (pct > 0 ? '+' : '') + pct + '%';
+    } else {
+      cOutG.textContent = '—';
+    }
+  }
+  [cSpend, cClaimed, cVerified].forEach(function (el) {
+    if (el) el.addEventListener('input', recalc);
+  });
+  recalc();
 
   // Theme: dark is the original mode
   var root = document.documentElement;

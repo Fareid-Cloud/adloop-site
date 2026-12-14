@@ -20,7 +20,7 @@
 <meta property="og:locale:alternate" content="ar">
 <meta name="theme-color" content="#0B0B0C">
 <link rel="preload" href="assets/fonts/inter-400-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/site.css?v=7">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='21' fill='%230E1116'/><path d='M6 6h84v4L10 90H6z' fill='%233B82F6' fill-opacity='.35'/><path d='M90 22v68H22z' fill='%233B82F6'/></svg>">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"AdLoop","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Marketing intelligence that recalculates ad performance on verified WhatsApp and Messenger conversations instead of platform-reported conversions.","url":"https://fareid-cloud.github.io/adloop-site/","inLanguage":["en","ar"],"offers":{"@type":"AggregateOffer","lowPrice":"0","highPrice":"6999","priceCurrency":"EGP","offerCount":4}}
@@ -253,10 +253,38 @@
     </div>
   </section>
 
+  <section class="section" id="math">
+    <div class="wrap">
+      <div class="head">
+        <p class="label" data-reveal>06 — The arithmetic</p>
+        <div>
+          <h2 data-reveal>What one customer actually costs.</h2>
+          <p data-reveal data-delay="1">Put your own month in. One number is what the platform hands you; the other is the one you can defend in a meeting.</p>
+        </div>
+      </div>
+      <div class="calc" data-reveal>
+        <div class="calc__inputs">
+          <label for="calcSpend">Monthly ad spend <span class="calc__unit" data-calc-cur>EGP</span></label>
+          <input id="calcSpend" type="number" inputmode="decimal" min="0" step="any" value="30000">
+          <label for="calcClaimed">Conversions the platform reports</label>
+          <input id="calcClaimed" type="number" inputmode="numeric" min="0" step="1" value="120">
+          <label for="calcVerified">Of those, conversations that actually happened</label>
+          <input id="calcVerified" type="number" inputmode="numeric" min="0" step="1" value="78">
+          <p class="calc__note">Example numbers. Replace them with yours.</p>
+        </div>
+        <div class="calc__out" aria-live="polite">
+          <div class="calc__row"><span>Cost per conversion, as reported</span><strong id="calcOutClaimed">—</strong></div>
+          <div class="calc__row"><span>Cost per verified conversation</span><strong id="calcOutVerified">—</strong></div>
+          <div class="calc__row calc__row--key"><span>The real cost is higher by</span><strong id="calcOutGap">—</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--bone" id="pricing">
     <div class="wrap">
       <div class="head">
-        <p class="label" data-reveal>06 — Pricing</p>
+        <p class="label" data-reveal>07 — Pricing</p>
         <div>
           <h2 data-reveal>Published prices. No sales call to find out.</h2>
           <p data-reveal data-delay="1">Egypt is priced for Egypt. The Gulf and the rest of the world pay the dollar list. Yearly billing charges ten months.</p>
@@ -312,7 +340,7 @@
   <section class="section" id="faq">
     <div class="wrap">
       <div class="head">
-        <p class="label" data-reveal>07 — Questions</p>
+        <p class="label" data-reveal>08 — Questions</p>
         <h2 data-reveal>Straight answers.</h2>
       </div>
       <div class="faq">
@@ -350,6 +378,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=6" defer></script>
+<script src="assets/site.js?v=7" defer></script>
 </body>
 </html>

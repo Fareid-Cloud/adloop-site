@@ -21,7 +21,7 @@
 <meta name="theme-color" content="#0B0B0C">
 <link rel="preload" href="../assets/fonts/plexar-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-400-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/site.css?v=7">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='21' fill='%230E1116'/><path d='M6 6h84v4L10 90H6z' fill='%233B82F6' fill-opacity='.35'/><path d='M90 22v68H22z' fill='%233B82F6'/></svg>">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"AdLoop","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"ذكاء تسويقي يعيد حساب أداء الإعلانات على محادثات واتساب وماسنجر الموثّقة بدلًا من تحويلات المنصّة المعلنة.","url":"https://fareid-cloud.github.io/adloop-site/ar/","inLanguage":["ar","en"],"offers":{"@type":"AggregateOffer","lowPrice":"0","highPrice":"6999","priceCurrency":"EGP","offerCount":4}}
@@ -252,10 +252,38 @@
     </div>
   </section>
 
+  <section class="section" id="math">
+    <div class="wrap">
+      <div class="head">
+        <p class="label" data-reveal>٠٦ — الحساب</p>
+        <div>
+          <h2 data-reveal>كم يكلّفك العميل فعلًا.</h2>
+          <p data-reveal data-delay="1">ضع شهرك أنت. رقم تعطيه المنصّة، ورقم تستطيع الدفاع عنه في اجتماع.</p>
+        </div>
+      </div>
+      <div class="calc" data-reveal>
+        <div class="calc__inputs">
+          <label for="calcSpend">مصروف الإعلانات الشهري <span class="calc__unit" data-calc-cur>EGP</span></label>
+          <input id="calcSpend" type="number" inputmode="decimal" min="0" step="any" value="30000">
+          <label for="calcClaimed">التحويلات التي تُبلِّغ بها المنصّة</label>
+          <input id="calcClaimed" type="number" inputmode="numeric" min="0" step="1" value="120">
+          <label for="calcVerified">منها محادثات حدثت فعلًا</label>
+          <input id="calcVerified" type="number" inputmode="numeric" min="0" step="1" value="78">
+          <p class="calc__note">أرقام كمثال. استبدلها بأرقامك.</p>
+        </div>
+        <div class="calc__out" aria-live="polite">
+          <div class="calc__row"><span>تكلفة التحويل كما تُبلِّغ المنصّة</span><strong id="calcOutClaimed">—</strong></div>
+          <div class="calc__row"><span>تكلفة المحادثة الموثّقة</span><strong id="calcOutVerified">—</strong></div>
+          <div class="calc__row calc__row--key"><span>الرقم الحقيقي يزيد بنسبة</span><strong id="calcOutGap">—</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--bone" id="pricing">
     <div class="wrap">
       <div class="head">
-        <p class="label" data-reveal>٠٦ — الأسعار</p>
+        <p class="label" data-reveal>٠٧ — الأسعار</p>
         <div>
           <h2 data-reveal>أسعار معلنة. بلا مكالمة مبيعات لتعرفها.</h2>
           <p data-reveal data-delay="1">مصر لها سعر مصر. والخليج وبقية العالم على قائمة الدولار. والاشتراك السنوي يحاسب على عشرة أشهر.</p>
@@ -311,7 +339,7 @@
   <section class="section" id="faq">
     <div class="wrap">
       <div class="head">
-        <p class="label" data-reveal>٠٧ — أسئلة</p>
+        <p class="label" data-reveal>٠٨ — أسئلة</p>
         <h2 data-reveal>إجابات مباشرة.</h2>
       </div>
       <div class="faq">
@@ -349,6 +377,6 @@
   </div>
 </footer>
 
-<script src="../assets/site.js?v=6" defer></script>
+<script src="../assets/site.js?v=7" defer></script>
 </body>
 </html>
