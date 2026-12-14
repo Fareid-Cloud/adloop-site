@@ -298,15 +298,15 @@ html[data-theme="light"] .hero__panel img{box-shadow:0 34px 58px -30px rgba(11,3
 
 /* ---- example strip: reported against verified ---- */
 .strip{margin-top:clamp(1.5rem,3vw,2rem)}
-.strip__bar{display:flex;height:58px;border:1px solid var(--rule);border-radius:var(--r-md);overflow:hidden}
+.strip__bar{display:flex;height:64px;border:1px solid var(--rule);border-radius:var(--r-md);overflow:hidden}
 .strip__seg{flex:0 0 var(--w);display:flex;flex-direction:column;justify-content:center;gap:2px;padding:0 .9rem;min-width:0}
-.strip__seg b{font-size:1.0625rem;font-weight:600;line-height:1.1}
+.strip__seg b{font-size:clamp(1.1rem,1.6vw,1.35rem);font-weight:600;line-height:1;letter-spacing:-.01em}
 .strip__seg i{font-style:normal;font-size:.75rem;color:var(--text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.seg--verified{background:color-mix(in srgb,var(--verified) 20%,transparent);box-shadow:inset 3px 0 0 var(--verified)}
+.seg--verified{background:color-mix(in srgb,var(--verified) 24%,transparent);box-shadow:inset 3px 0 0 var(--verified)}
 .seg--claimed{background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--claimed) 26%,transparent) 0 3px,transparent 3px 8px);box-shadow:inset 3px 0 0 var(--claimed)}
 .strip__figs{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 2rem}
 @media (min-width:780px){.strip__figs{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .strip__figs b{display:block;font-size:clamp(1.45rem,2.6vw,2rem);font-weight:600;letter-spacing:-.02em}
 .strip__figs span{display:block;margin-top:.4rem;font-size:var(--t-small);color:var(--text-2);line-height:1.5}
 .strip__note{margin-top:1.4rem;font-size:var(--t-small);color:var(--text-3)}
-@media (max-width:600px){.strip__bar{height:52px}.strip__seg i{display:none}}
+@media (max-width:600px){.strip__bar{height:56px}}
