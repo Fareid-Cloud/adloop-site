@@ -291,6 +291,7 @@ html[data-theme="light"] .hero__panel img{box-shadow:0 34px 58px -30px rgba(11,3
 .ilist li{display:flex;gap:.9rem;padding:clamp(1rem,2vw,1.35rem) clamp(1rem,2vw,1.4rem);background:var(--bg)}
 .section--surface .ilist li{background:var(--surface)}
 .ilist img{width:28px;height:28px;object-fit:contain;flex:none;margin-top:.15rem}
+.ilist li:last-child:nth-child(odd){grid-column:1/-1}
 .ilist h3{font-size:1rem;font-weight:600;margin:0}
 .ilist p{margin-top:.35rem;font-size:var(--t-small);color:var(--text-2);line-height:1.6}
 .soon{margin-top:clamp(2rem,4vw,3rem);padding-top:1.5rem;border-top:1px solid var(--rule);color:var(--text-3);font-size:var(--t-small);line-height:1.75;max-width:64ch}
