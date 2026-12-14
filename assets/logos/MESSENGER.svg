@@ -1,0 +1,11 @@
+<svg viewBox="0 0 48 48" aria-label="Messenger">
+          <defs>
+            <linearGradient id="adloop-msgr" x1="12" y1="42" x2="36" y2="8" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#0099FF" />
+              <stop offset=".6" stop-color="#A033FF" />
+              <stop offset="1" stop-color="#FF5280" />
+            </linearGradient>
+          </defs>
+          <path fill="url(#adloop-msgr)" d="M24 4C12.7 4 4 12.3 4 23.5c0 6.4 2.9 12 7.4 15.7V46l6.8-3.7c1.8.5 3.7.8 5.8.8 11.3 0 20-8.3 20-19.6S35.3 4 24 4z" />
+          <path fill="#fff" d="M12 29.4l9.7-10.3 5 5.2 8.9-5.2-9.7 10.3-5-5.2-8.9 5.2z" />
+        </svg>
