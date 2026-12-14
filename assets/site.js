@@ -76,7 +76,7 @@
     cOutV.textContent = perVerified === null ? '—' : money(perVerified, cur);
     if (perClaimed && perVerified) {
       var pct = Math.round((perVerified / perClaimed - 1) * 100);
-      cOutG.textContent = (pct > 0 ? '+' : '') + pct + '%';
+      cOutG.textContent = (pct < 0 ? '\u2212' + Math.abs(pct) : String(pct)) + '%';
     } else {
       cOutG.textContent = '—';
     }
