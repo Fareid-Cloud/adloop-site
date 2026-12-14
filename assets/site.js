@@ -83,7 +83,7 @@
     cOutV.textContent = perVerified === null ? '—' : money(perVerified, cur);
     if (perClaimed && perVerified) {
       var pct = Math.round((perVerified / perClaimed - 1) * 100);
-      cOutG.textContent = (pct < 0 ? '\u2212' + Math.abs(pct) : String(pct)) + '%';
+      cOutG.textContent = Math.abs(pct) + '%';
       if (cGapLabel) {
         cGapLabel.textContent = pct > 0 ? cGapLabel.dataset.higher
           : pct < 0 ? cGapLabel.dataset.lower
@@ -91,6 +91,7 @@
       }
     } else {
       cOutG.textContent = '—';
+      if (cGapLabel && cGapLabel.dataset.none) cGapLabel.textContent = cGapLabel.dataset.none;
     }
   }
   [cSpend, cClaimed, cVerified].forEach(function (el) {
