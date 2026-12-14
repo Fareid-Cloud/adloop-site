@@ -115,7 +115,7 @@ html[lang="ar"] .compare thead th{letter-spacing:0;text-transform:none;font-size
 }
 .header.is-solid{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-bottom-color:var(--rule);padding-block:.6rem}
 .brand{display:flex;align-items:center;gap:.6rem;font-weight:600;font-size:1.0625rem;letter-spacing:-.02em}
-.brand svg{width:26px;height:26px;flex:none}
+.brand svg,.brand__mark{width:26px;height:26px;flex:none}
 .nav{display:flex;gap:clamp(1rem,2vw,1.9rem);font-size:.875rem;font-weight:500;color:var(--text-2)}
 .nav a{transition:color .25s}
 .nav a:hover{color:var(--text)}
