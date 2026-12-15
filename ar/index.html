@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#0B0B0C">
 <link rel="preload" href="../assets/fonts/plexar-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-400-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=16">
+<link rel="stylesheet" href="../assets/site.css?v=17">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script type="application/ld+json">
@@ -35,6 +35,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ar","mainEntity":[{"@type":"Question","name":"هل عليّ تغيير طريقة إدارة إعلاناتي؟","acceptedAnswer":{"@type":"Answer","text":"لا. تربط حساب الإعلانات عبر OAuth ويقرأه AdLoop إلى جانب ما تفعله أصلًا. ولا يتغيّر شيء في الحساب إلا إذا شغّلت التنفيذ للأتمتة أو للتوسيع."}},{"@type":"Question","name":"هل أحتاج WhatsApp Business API؟","acceptedAnswer":{"@type":"Answer","text":"لا. التحقّق يعمل برابط واتساب وكود داخل النصّ المُعدّ مسبقًا، يُطابَق بمُعرّف النقرة. ومحادثات ماسنجر تُقرأ عبر ويب هوك الصفحة نفسه."}},{"@type":"Question","name":"أي المنصّات مدعومة؟","acceptedAnswer":{"@type":"Answer","text":"جوجل وميتا وتيك توك، لقراءة الأداء ولرفع التحويلات الموثّقة. والمتاجر: شوبيفاي وسلّة وزد ووكومرس وإيزي أوردرز."}},{"@type":"Question","name":"ما الذي يحدث لبياناتي؟","acceptedAnswer":{"@type":"Answer","text":"كل مساحة عمل معزولة، ولكل مقعد دخول مستقل، وعلى الحساب تحقّق بخطوتين وحماية CSRF وتحديد لعدد الطلبات. والأسئلة التي تُطرح عبر خادم MCP للقراءة فقط."}},{"@type":"Question","name":"هل الواجهة بالعربية؟","acceptedAnswer":{"@type":"Answer","text":"الواجهة تعمل بالعربية والإنجليزية. والعربية تخطيط كامل من اليمين إلى اليسار، لا قائمة مترجمة."}}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
 <a class="sr" href="#main">انتقل إلى المحتوى</a>
 
 <header class="header" id="header">
@@ -91,12 +93,12 @@
       </div>
       </div>
       <figure class="hero__panel">
-        <img src="../assets/product-truth.webp" width="1030" height="648" alt="مركز الحقيقة في AdLoop: ١٦١٥ تحويلًا بلّغت عنه المنصّات مقابل ٦٣٧ موثّقًا" decoding="async">
+        <img src="../assets/product-truth.webp" width="1030" height="648" fetchpriority="high" alt="مركز الحقيقة في AdLoop: ١٦١٥ تحويلًا بلّغت عنه المنصّات مقابل ٦٣٧ موثّقًا" decoding="async">
         <figcaption class="mono">مركز الحقيقة · مساحة عمل تجريبية</figcaption>
       </figure>
       </div>
 
-      <div class="diagram" aria-label="كيف يتم التحقّق">
+      <div class="diagram" role="group" aria-label="كيف يتم التحقّق">
         <div class="diagram__head">
           <p class="mono" style="color:var(--muted-2)">كيف يُتحقَّق من التحويل</p>
           <div class="diagram__legend">
@@ -366,6 +368,7 @@
         <button data-cur="SAR" aria-pressed="false">SAR</button>
         <button data-cur="USD" aria-pressed="false">USD</button>
       </div>
+      <p class="sr" aria-live="polite" data-cur-status data-msg="الأسعار معروضة بالـ {cur}"></p>
       <div class="plans">
         <article class="plan">
           <p class="plan__name">مجانية</p>
@@ -442,6 +445,6 @@
   </div>
 </footer>
 
-<script src="../assets/site.js?v=10" defer></script>
+<script src="../assets/site.js?v=11" defer></script>
 </body>
 </html>

@@ -25,7 +25,7 @@
 <meta property="og:locale:alternate" content="ar">
 <meta name="theme-color" content="#0B0B0C">
 <link rel="preload" href="assets/fonts/inter-400-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=16">
+<link rel="stylesheet" href="assets/site.css?v=17">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script type="application/ld+json">
@@ -34,6 +34,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do I have to change how my ads run?","acceptedAnswer":{"@type":"Answer","text":"No. You connect the ad account with OAuth and AdLoop reads it alongside whatever you already do. Nothing is changed in the account unless you turn on execution for automation or Scale."}},{"@type":"Question","name":"Do I need a WhatsApp Business API?","acceptedAnswer":{"@type":"Answer","text":"No. Verification works with a WhatsApp link and a code inside the prefilled message, matched by the click ID. Messenger conversations are read through the page's own webhook."}},{"@type":"Question","name":"Which platforms are supported?","acceptedAnswer":{"@type":"Answer","text":"Google Ads, Meta and TikTok, for reading performance and for uploading verified conversions back. Stores: Shopify, Salla, Zid, WooCommerce and EasyOrders."}},{"@type":"Question","name":"What happens to my data?","acceptedAnswer":{"@type":"Answer","text":"Each workspace is isolated, seats are separate logins, and the account has two-factor authentication, CSRF protection and rate limiting. Questions asked through the MCP server are read-only."}},{"@type":"Question","name":"Is it in Arabic?","acceptedAnswer":{"@type":"Answer","text":"The interface runs in Arabic and English. Arabic is a real layout, right-to-left, not a translated menu."}}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
 <a class="sr" href="#main">Skip to content</a>
 
 <header class="header" id="header">
@@ -90,12 +92,12 @@
       </div>
       </div>
       <figure class="hero__panel">
-        <img src="assets/product-truth.webp" width="1030" height="648" alt="AdLoop Truth Center: 1,615 conversions reported by the platforms against 637 verified" decoding="async">
+        <img src="assets/product-truth.webp" width="1030" height="648" fetchpriority="high" alt="AdLoop Truth Center: 1,615 conversions reported by the platforms against 637 verified" decoding="async">
         <figcaption class="mono">Truth Center · example workspace</figcaption>
       </figure>
       </div>
 
-      <div class="diagram" aria-label="How verification works">
+      <div class="diagram" role="group" aria-label="How verification works">
         <div class="diagram__head">
           <p class="mono" style="color:var(--muted-2)">How a conversion is verified</p>
           <div class="diagram__legend">
@@ -367,6 +369,7 @@
         <button data-cur="SAR" aria-pressed="false">SAR</button>
         <button data-cur="USD" aria-pressed="false">USD</button>
       </div>
+      <p class="sr" aria-live="polite" data-cur-status data-msg="Prices shown in {cur}"></p>
       <div class="plans">
         <article class="plan">
           <p class="plan__name">Free</p>
@@ -443,6 +446,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=10" defer></script>
+<script src="assets/site.js?v=11" defer></script>
 </body>
 </html>

@@ -24,6 +24,7 @@
   // Pricing currency
   var buttons = document.querySelectorAll('.cur button');
   var prices = document.querySelectorAll('.plan__price');
+  var curStatus = document.querySelector('[data-cur-status]');
   function setCurrency(cur) {
     buttons.forEach(function (b) {
       b.setAttribute('aria-pressed', b.dataset.cur === cur ? 'true' : 'false');
@@ -42,6 +43,9 @@
       }
       if (suffix) suffix.textContent = cur;
     });
+    if (curStatus && curStatus.dataset.msg) {
+      curStatus.textContent = curStatus.dataset.msg.replace('{cur}', cur);
+    }
   }
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { setCurrency(b.dataset.cur); if (typeof recalc === 'function') recalc(); });
