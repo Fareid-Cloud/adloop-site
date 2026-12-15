@@ -1,0 +1,22 @@
+# AdLoop — every cost recalculated on verified conversations
+
+> AdLoop reads ad platforms, inboxes and stores, then counts a conversion only when a
+> real conversation confirms it. Every cost, decision and budget move is recalculated
+> on that verified number instead of the platform's reported one.
+> English is the default language; the Arabic version sits under /ar/.
+
+## Pages
+- [Home: how a conversion is verified](https://fareid-cloud.github.io/adloop-site/)
+- [Integrations: what AdLoop reads today](https://fareid-cloud.github.io/adloop-site/integrations.html)
+- [Arabic home](https://fareid-cloud.github.io/adloop-site/ar/)
+- [Arabic integrations](https://fareid-cloud.github.io/adloop-site/ar/integrations.html)
+
+## What it connects (live today)
+- Ad platforms: Google Ads, Meta Ads (Facebook and Instagram), TikTok Ads. Spend, campaigns, search terms and conversion upload back to the platform.
+- Conversations: WhatsApp Business (click ID carried in the prefilled message, no API needed) and Messenger.
+- Stores: Shopify, Salla, Zid, WooCommerce, Easy Orders.
+
+## Notes
+- Ten connections work end to end; nine more are named as planned and are not sold.
+- The site publishes no fixed prices; pricing is on the page's pricing section.
+- Last updated: 2026-12-16
