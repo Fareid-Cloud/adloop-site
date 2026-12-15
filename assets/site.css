@@ -120,7 +120,7 @@ html[lang="ar"] .compare thead th{letter-spacing:0;text-transform:none;font-size
 .nav a{transition:color .25s}
 .nav a:hover{color:var(--text)}
 .hd-end{display:flex;align-items:center;gap:.75rem}
-.lang{font-size:.8125rem;font-weight:500;color:var(--text-3)}
+.lang{font-size:.8125rem;font-weight:500;color:var(--text-3);direction:ltr}
 .lang a{padding:.2rem .3rem}
 .lang a[aria-current="true"]{color:var(--text)}
 .theme-btn{width:30px;height:30px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:var(--r-sm);color:var(--text-2)}
