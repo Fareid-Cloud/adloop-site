@@ -313,3 +313,8 @@ html[data-theme="light"] .hero__panel img{box-shadow:0 34px 58px -30px rgba(11,3
 
 .skip{position:fixed;top:.75rem;inset-inline-start:.75rem;z-index:200;background:var(--blue);color:#fff;font-size:.85rem;font-weight:600;padding:.7rem 1.15rem;border-radius:6px;text-decoration:none;transform:translateY(-220%);transition:transform .25s ease}
 .skip:focus{transform:none}
+
+/* ---- native UI + selection (2026-12-16) ---- */
+:root { color-scheme: dark; }
+html[data-theme="light"] { color-scheme: light; }
+::selection { background: var(--blue); color: #0A0D11; }
