@@ -122,17 +122,43 @@
   var sheet = document.getElementById('sheet');
   var openBtn = document.getElementById('menuOpen');
   var closeBtn = document.getElementById('menuClose');
+  var lastFocus = null;
+  function setPageInert(state) {
+    var kids = document.body.children;
+    for (var i = 0; i < kids.length; i++) {
+      var el = kids[i];
+      if (el === sheet || el.tagName === 'SCRIPT' || el.tagName === 'STYLE') continue;
+      if (state) el.setAttribute('inert', '');
+      else el.removeAttribute('inert');
+    }
+  }
+  function menuFocusables() {
+    return sheet ? sheet.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])') : [];
+  }
   function setSheet(state) {
     if (!sheet) return;
+    if (state) lastFocus = document.activeElement;
     sheet.classList.toggle('open', state);
+    sheet.setAttribute('aria-hidden', state ? 'false' : 'true');
+    setPageInert(state);
     if (openBtn) openBtn.setAttribute('aria-expanded', state ? 'true' : 'false');
     document.body.style.overflow = state ? 'hidden' : '';
     if (state && closeBtn) closeBtn.focus();
+    else if (!state && lastFocus && lastFocus.focus) { lastFocus.focus(); lastFocus = null; }
   }
+  if (sheet) sheet.setAttribute('aria-hidden', 'true');
   if (openBtn) openBtn.addEventListener('click', function () { setSheet(true); });
   if (closeBtn) closeBtn.addEventListener('click', function () { setSheet(false); });
   if (sheet) sheet.addEventListener('click', function (e) { if (e.target.tagName === 'A') setSheet(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setSheet(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { setSheet(false); return; }
+    if (e.key !== 'Tab' || !sheet || !sheet.classList.contains('open')) return;
+    var f = menuFocusables();
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
 
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
