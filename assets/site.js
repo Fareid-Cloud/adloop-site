@@ -74,8 +74,25 @@
     }
   }
   buttons.forEach(function (b) {
-    b.addEventListener('click', function () { setCurrency(b.dataset.cur); if (typeof recalc === 'function') recalc(); });
+    b.addEventListener('click', function () {
+      setCurrency(b.dataset.cur);
+      // The choice he made last time stays made. The theme already does this;
+      // a Gulf visitor should not have to re-pick riyals on every visit.
+      try { localStorage.setItem('adloop-cur', b.dataset.cur); } catch (e) {}
+      if (typeof recalc === 'function') recalc();
+    });
   });
+  // Restored on the next tick, so the arithmetic below has its inputs by then.
+  setTimeout(function () {
+    var savedCur = null;
+    try { savedCur = localStorage.getItem('adloop-cur'); } catch (e) {}
+    if (!savedCur) return;
+    var known = false;
+    buttons.forEach(function (b) { if (b.dataset.cur === savedCur) known = true; });
+    if (!known) return;
+    setCurrency(savedCur);
+    if (typeof recalc === 'function') recalc();
+  }, 0);
 
 
   // The arithmetic: what the platform reports against what happened
