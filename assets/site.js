@@ -1,3 +1,29 @@
+// GA4 — AdLoop
+(function () {
+  var ID = 'G-BZDS89MXDM';
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', ID);
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    var ev = null;
+    if (h.indexOf('wa.me') > -1) ev = 'whatsapp_click';
+    else if (h.indexOf('mailto:') === 0) ev = 'email_click';
+    else if (h.indexOf('tel:') === 0) ev = 'call_click';
+    else if (h.indexOf('adloop-saas.vercel.app') > -1) ev = 'app_click';
+    if (!ev || typeof gtag !== 'function') return;
+    var txt = (a.getAttribute('aria-label') || a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+    gtag('event', ev, { link_url: a.href, link_text: txt, page_location: location.pathname });
+  }, true);
+})();
+
 // AdLoop — site.js (no dependencies)
 (function () {
   'use strict';
